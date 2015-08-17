@@ -5,7 +5,6 @@
 |---------|--------|
 | [Android-MVVM模式](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-23/Android-MVVM模式.md)  | [shenyansycn](https://github.com/shenyansycn) 
 | [Android-MVPR-架构模式-Part1](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-23/Android-MVPR-架构模式-Part1.md)  | [chaossss](https://github.com/chaossss) 
-| [Android双向数据绑定](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-23/Android双向数据绑定.md)  | [tiiime](https://github.com/tiiime) 
 | [使用Espresso进行UI测试](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-23/使用Espresso进行UI测试.md)  | [desmond1121](https://github.com/desmond1121) 
 | [使用TDD的方式开发一个Hackernews客户端](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-23/使用TDD的方式开发一个Hackernews客户端.md)  | [Anthonyeef](https://github.com/Anthonyeef) 
 
