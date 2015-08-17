@@ -4,35 +4,35 @@
 | 文章名称 |   译者  | 
 |---------|--------|
 | [Android-Activity测试](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-22/Android-Activity测试.md)  | [desmond1121](https://github.com/desmond1121) 
-| [深入剖析Android网络开发库-part1: OkHttp, Volley and Gson](issue-22/深入剖析Android网络开发库-part1.md)  | [chaossss](https://github.com/chaossss) 
-| [Binder框架解析](issue-22/Binder框架解析.md)  | [Mr.simple](https://github.com/bboyfeiyu) 
-| [Android中的AOP编程](issue-22/Android中的AOP编程.md)  | [byronwind](https://github.com/byronwind) 
+| [深入剖析Android网络开发库-part1: OkHttp, Volley and Gson](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-22/深入剖析Android网络开发库-part1.md)  | [chaossss](https://github.com/chaossss) 
+| [Binder框架解析](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-22/Binder框架解析.md)  | [Mr.simple](https://github.com/bboyfeiyu) 
+| [Android中的AOP编程](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-22/Android中的AOP编程.md)  | [byronwind](https://github.com/byronwind) 
 
 
 
 # 2015.8.3 ( 第二十一期 )
 | 文章名称 |   译者  | 
 |---------|--------|
-| [Android数据绑定-再见Presenter,你好ViewModel](issue-21/Android数据绑定-再见Presenter,你好ViewModel.md)  | [ASCE1885](https://github.com/ASCE1885) 
-| [TextView预渲染研究](issue-21/TextView预渲染研究.md)  | [ragnraok](http://ragnraok.github.io/) 
-| [Yelp是如何通过Glide优化图片加载的](issue-21/Yelp是如何通过Glide优化图片加载的.md)  | [tiiime](https://github.com/tiiime) 
-| [使用Mockito对异步方法进行单元测试](issue-21/使用Mockito对异步方法进行单元测试.md)  | [Mr.Simple](https://github.com/bboyfeiyu) 
+| [Android数据绑定-再见Presenter,你好ViewModel](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-21/Android数据绑定-再见Presenter,你好ViewModel.md)  | [ASCE1885](https://github.com/ASCE1885) 
+| [TextView预渲染研究](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-21/TextView预渲染研究.md)  | [ragnraok](http://ragnraok.github.io/) 
+| [Yelp是如何通过Glide优化图片加载的](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-21/Yelp是如何通过Glide优化图片加载的.md)  | [tiiime](https://github.com/tiiime) 
+| [使用Mockito对异步方法进行单元测试](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-21/使用Mockito对异步方法进行单元测试.md)  | [Mr.Simple](https://github.com/bboyfeiyu) 
 
 
 
 # 2015.7.27 ( 第二十期 )
 | 文章名称 |   译者  | 
 |---------|--------|
-| [在你开发应用前应知道的六件事情](issue-20/在你开发应用前应知道的六件事情.md)  | [dengshiwei](https://github.com/dengshiwei)
-| [检测和解决Android应用的性能问题](issue-20/检测和解决Android应用的性能问题.md)  | [Mr.Simple](https://github.com/bboyfeiyu) 
+| [在你开发应用前应知道的六件事情](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-20/在你开发应用前应知道的六件事情.md)  | [dengshiwei](https://github.com/dengshiwei)
+| [检测和解决Android应用的性能问题](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-20/检测和解决Android应用的性能问题.md)  | [Mr.Simple](https://github.com/bboyfeiyu) 
 
 
 # 2015.7.20 ( 第十九期 )
 | 文章名称 |   译者  | 
 |---------|--------|
-| [RxJava-Observables单元测试](issue-19/RxJava-Observables单元测试.md)  | [dengshiwei](https://github.com/dengshiwei) 
-| [gradle技巧之语法浅谈](issue-19/gradle技巧之语法浅谈.md)  | [FTExplore](https://github.com/FTExplore) 
-| [Android-UI自动化测试](issue-19/Android-UI自动化测试.md)  | [Doris](https://github.com/DorisMinmin) 
+| [RxJava-Observables单元测试](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-19/RxJava-Observables单元测试.md)  | [dengshiwei](https://github.com/dengshiwei) 
+| [gradle技巧之语法浅谈](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-19/gradle技巧之语法浅谈.md)  | [FTExplore](https://github.com/FTExplore) 
+| [Android-UI自动化测试](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-19/Android-UI自动化测试.md)  | [Doris](https://github.com/DorisMinmin) 
 
 
 
@@ -40,12 +40,12 @@
 # 2015.7.13 ( 第十八期 )
 | 文章名称 |   译者  | 
 |---------|--------|
-| [用组合代替继承能为Activity带来什么](issue-18/用组合代替继承能为Activity带来什么.md)  | [chaossss](https://github.com/chaossss) 
-| [Android-UI自动化测试](issue-18/Android-UI自动化测试.md)  | [Ashraff Hathibelagal](https://github.com/http://tutsplus.com/authors/ashraff-hathibelagal) 
-| [Service测试](issue-18/Service测试.md)  | [sjyin](https://github.com/yinshijian-kkb) 
-| [如何提高你的代码质量](issue-18/如何提高你的代码质量.md)  | [dengshiwei](https://github.com/dengshiwei) 
-| [拖拽RecyclerView](issue-18/拖拽RecyclerView.md)  | [objectlife](https://github.com/objectlife) 
-| [还在用Toast？你Out啦，试试Snackbar吧！](issue-18/还在用Toast？你Out啦，试试Snackbar吧！.md)  | [objectlife](https://github.com/objectlife) 
+| [用组合代替继承能为Activity带来什么](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-18/用组合代替继承能为Activity带来什么.md)  | [chaossss](https://github.com/chaossss) 
+| [Android-UI自动化测试](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-18/Android-UI自动化测试.md)  | [Ashraff Hathibelagal](https://github.com/http://tutsplus.com/authors/ashraff-hathibelagal) 
+| [Service测试](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-18/Service测试.md)  | [sjyin](https://github.com/yinshijian-kkb) 
+| [如何提高你的代码质量](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-18/如何提高你的代码质量.md)  | [dengshiwei](https://github.com/dengshiwei) 
+| [拖拽RecyclerView](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-18/拖拽RecyclerView.md)  | [objectlife](https://github.com/objectlife) 
+| [还在用Toast？你Out啦，试试Snackbar吧！](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-18/还在用Toast？你Out啦，试试Snackbar吧！.md)  | [objectlife](https://github.com/objectlife) 
 
 
 
@@ -53,12 +53,12 @@
 # 2015.7.6 ( 第十七期 )
 | 文章名称 |   译者  | 
 |---------|--------|
-| [如何使用Android-Studio把自己的Android-library分发到jCenter和Maven-Central](issue-17/如何使用Android-Studio把自己的Android-library分发到jCenter和Maven-Central.md)  | [jianghejie](https://github.com/jianghejie) 
-| [Android开发III-规范与性能](issue-17/Android开发III-规范与性能.md)  | [dustookk](https://github.com/dustookk) 
-| [Android中的帧动画](issue-17/Android中的帧动画.md)  | [jianghejie](https://github.com/jianghejie) 
-| [为什么需要在你的Crash报告中使用git-SHA](issue-17/为什么需要在你的Crash报告中使用git-SHA.md)  | [sjyin](https://github.com/yinshijian-kkb) 
-| [当钢铁侠变得反应更快-RxJava](issue-17/当钢铁侠变得反应更快-RxJava.md)  | [BownX](https://github.com/BownX) 
-| [使用RxJava从几个数据源中加载数据](issue-17/使用RxJava从几个数据源中加载数据.md)  | [sjyin](https://github.com/yinshijian-kkb) 
+| [如何使用Android-Studio把自己的Android-library分发到jCenter和Maven-Central](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-17/如何使用Android-Studio把自己的Android-library分发到jCenter和Maven-Central.md)  | [jianghejie](https://github.com/jianghejie) 
+| [Android开发III-规范与性能](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-17/Android开发III-规范与性能.md)  | [dustookk](https://github.com/dustookk) 
+| [Android中的帧动画](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-17/Android中的帧动画.md)  | [jianghejie](https://github.com/jianghejie) 
+| [为什么需要在你的Crash报告中使用git-SHA](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-17/为什么需要在你的Crash报告中使用git-SHA.md)  | [sjyin](https://github.com/yinshijian-kkb) 
+| [当钢铁侠变得反应更快-RxJava](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-17/当钢铁侠变得反应更快-RxJava.md)  | [BownX](https://github.com/BownX) 
+| [使用RxJava从几个数据源中加载数据](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-17/使用RxJava从几个数据源中加载数据.md)  | [sjyin](https://github.com/yinshijian-kkb) 
 
 
 
@@ -67,90 +67,90 @@
 # 2015.6.29 ( 第十六期 )
 | 文章名称 |   译者  | 
 |---------|--------|
-| [手动实现布局Transitions动画-第一部分.md](issue-16/手动实现布局Transitions动画-第一部分.md)  | [Mr.Simple](https://github.com/bboyfeiyu)    
-| [手动实现布局Transitions动画-第二部分](issue-16/手动实现布局Transitions动画-第一部分.md)  | [Mr.Simple](https://github.com/bboyfeiyu)
-| [手动实现布局Transitions动画-第三部分](issue-16/手动实现布局Transitions动画-第一部分.md)  | [Mr.Simple](https://github.com/bboyfeiyu)      |
-| [为什么你应该停止使用EventBus](issue-16/为什么你应该停止使用EventBus.md)  | [Zhaoyy](https://github.com/Zhaoyy)      |
-| [结合RxJava更简单地使用SQLite](issue-16/结合RxJava更简单地使用SQLite.md)  | [tiiime](https://github.com/tiiime)      |
-| [Android一体机模式：规则限制](issue-16/Android一体机模式：规则限制.md)  | [rocko](https://github.com/zhengxiaopeng)
+| [手动实现布局Transitions动画-第一部分.md](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-16/手动实现布局Transitions动画-第一部分.md)  | [Mr.Simple](https://github.com/bboyfeiyu)    
+| [手动实现布局Transitions动画-第二部分](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-16/手动实现布局Transitions动画-第一部分.md)  | [Mr.Simple](https://github.com/bboyfeiyu)
+| [手动实现布局Transitions动画-第三部分](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-16/手动实现布局Transitions动画-第一部分.md)  | [Mr.Simple](https://github.com/bboyfeiyu)      |
+| [为什么你应该停止使用EventBus](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-16/为什么你应该停止使用EventBus.md)  | [Zhaoyy](https://github.com/Zhaoyy)      |
+| [结合RxJava更简单地使用SQLite](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-16/结合RxJava更简单地使用SQLite.md)  | [tiiime](https://github.com/tiiime)      |
+| [Android一体机模式：规则限制](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-16/Android一体机模式：规则限制.md)  | [rocko](https://github.com/zhengxiaopeng)
 
 
 
 # 2015.6.23 ( 第十五期 )
 | 文章名称 |   译者  | 
 |---------|--------|
-| [2015-Google-IO带来的新Android开发工具.md](issue-15/2015-Google-IO带来的新Android开发工具 .md)  | [ Mario Zechner](http://robovm.com/author/mario/)      
-| [Android-C++引用计数介绍](issue-15/Android-C++引用计数介绍.md)  | [Bin Chen](https://plus.google.com/+PierrChen/posts) 
-| [Android-M的App-Links实现详解](issue-15/Android-M的App-Links实现详解.md)  | [jianghejie](https://github.com/jianghejie)      |
-| [facebook代码分析工具-infer](issue-15/facebook代码分析工具-infer.md)  | [Mr.Simple](https://github.com/bboyfeiyu)      |
-| [你可能漏掉的知识点-onResumeFragments](issue-15/你可能漏掉的知识点-onResumeFragments.md)  | [jianghejie](https://github.com/jianghejie)      |
-| [如何修复编译时的MultiDex崩溃.md](issue-15/你可能漏掉的知识点-onResumeFragments.md)  | [zijianwang90](https://github.com/zijianwang90)      |
+| [2015-Google-IO带来的新Android开发工具.md](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-15/2015-Google-IO带来的新Android开发工具 .md)  | [ Mario Zechner](http://robovm.com/author/mario/)      
+| [Android-C++引用计数介绍](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-15/Android-C++引用计数介绍.md)  | [Bin Chen](https://plus.google.com/+PierrChen/posts) 
+| [Android-M的App-Links实现详解](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-15/Android-M的App-Links实现详解.md)  | [jianghejie](https://github.com/jianghejie)      |
+| [facebook代码分析工具-infer](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-15/facebook代码分析工具-infer.md)  | [Mr.Simple](https://github.com/bboyfeiyu)      |
+| [你可能漏掉的知识点-onResumeFragments](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-15/你可能漏掉的知识点-onResumeFragments.md)  | [jianghejie](https://github.com/jianghejie)      |
+| [如何修复编译时的MultiDex崩溃.md](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-15/你可能漏掉的知识点-onResumeFragments.md)  | [zijianwang90](https://github.com/zijianwang90)      |
 
 # 2015.6.12 ( 第十四期 )
 | 文章名称 |   译者  | 
 |---------|--------|
-| [Android-Design-Support-Library](issue-14/Android-Design-Support-Library.md)  | [MiJack](https://github.com/MiJack)      |
-| [新的测试注解](issue-14/新的测试注解.md)  | [Mr.Simple](https://github.com/bboyfeiyu) 
-| [Android之WebRTC介绍](issue-14/Android之WebRTC介绍.md)  | [DorisMinmin](https://github.com/DorisMinmin)      |
-| [Design-Support-Library(I)-Navigation-View](issue-14/Design-Support-Library(I)-Navigation-View.md)  | [tiiime](https://github.com/tiiime)      |
-| [MVVM 模式简介](issue-14/MVVM 模式简介.md)  | [chaossss](https://github.com/chaossss)      |
+| [Android-Design-Support-Library](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-14/Android-Design-Support-Library.md)  | [MiJack](https://github.com/MiJack)      |
+| [新的测试注解](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-14/新的测试注解.md)  | [Mr.Simple](https://github.com/bboyfeiyu) 
+| [Android之WebRTC介绍](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-14/Android之WebRTC介绍.md)  | [DorisMinmin](https://github.com/DorisMinmin)      |
+| [Design-Support-Library(I)-Navigation-View](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-14/Design-Support-Library(I)-Navigation-View.md)  | [tiiime](https://github.com/tiiime)      |
+| [MVVM 模式简介](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-14/MVVM 模式简介.md)  | [chaossss](https://github.com/chaossss)      |
     |
 
 # 2015.6.5 ( 第十三期 )
 | 文章名称 |   译者  | 
 |---------|--------|
-| [Square：从今天开始抛弃Fragment吧！](issue-13/Square：从今天开始抛弃Fragment吧！.md)  | [chaossss](https://github.com/chaossss)      |
-| [Android进行单元测试难在哪-终](issue-13/Android进行单元测试难在哪-终.md)  | [chaossss](https://github.com/chaossss)|
-| [优化android-studio编译效率的方法](issue-13/优化android-studio编译效率的方法.md)  | [FTExplore](https://github.com/FTExplore)      |
-| [创建 RecyclerView LayoutManager – Part 2](issue-13/创建-RecyclerView-LayoutManager-Part-2.md)  | [tiiime](https://github.com/tiiime)|
-| [创建-RecyclerView-LayoutManager-Part-3](issue-13/创建-RecyclerView-LayoutManager-Part-3.md)  | [tiiime](https://github.com/tiiime)     |
-| [创建-RecyclerView-LayoutManager-Redux](issue-13/创建-RecyclerView-LayoutManager-Redux.md)  | [Mr.Simple](https://github.com/bboyfeiyu)     |
+| [Square：从今天开始抛弃Fragment吧！](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-13/Square：从今天开始抛弃Fragment吧！.md)  | [chaossss](https://github.com/chaossss)      |
+| [Android进行单元测试难在哪-终](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-13/Android进行单元测试难在哪-终.md)  | [chaossss](https://github.com/chaossss)|
+| [优化android-studio编译效率的方法](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-13/优化android-studio编译效率的方法.md)  | [FTExplore](https://github.com/FTExplore)      |
+| [创建 RecyclerView LayoutManager – Part 2](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-13/创建-RecyclerView-LayoutManager-Part-2.md)  | [tiiime](https://github.com/tiiime)|
+| [创建-RecyclerView-LayoutManager-Part-3](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-13/创建-RecyclerView-LayoutManager-Part-3.md)  | [tiiime](https://github.com/tiiime)     |
+| [创建-RecyclerView-LayoutManager-Redux](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-13/创建-RecyclerView-LayoutManager-Redux.md)  | [Mr.Simple](https://github.com/bboyfeiyu)     |
 
 
 
 # 2015.5.31 ( 第十二期 )
 | 文章名称 |   译者  | 
 |---------|--------|
-| [自动化Android开发](issue-12/自动化Android开发.md)  | [tmc9031](https://github.com/tmc9031)      |
-| [Android进行单元测试难在哪-part4](issue-12/Android进行单元测试难在哪-part4.md)  | [chaossss](https://github.com/chaossss)|
-| [当复仇者联盟遇上Dragger2、RxJava和Retrofit的巧妙结合](issue-12/当复仇者联盟遇上Dragger2、RxJava和Retrofit的巧妙结合.md)  | [Rocko](https://github.com/Rocko)      |
-| [Ted Mosby - 软件架构](issue-12/MVP框架Mosby架构详解.md)  | [Mr.Simple](https://github.com/bboyfeiyu)|
-| [Android自动截屏工具](issue-12/Android自动截屏工具.md)  | [sundroid](https://github.com/sundroid)     |
-| [Android上MVP的介绍](issue-12/Android上MVP的介绍.md)  | [MiJack](https://github.com/MiJack)     |
+| [自动化Android开发](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-12/自动化Android开发.md)  | [tmc9031](https://github.com/tmc9031)      |
+| [Android进行单元测试难在哪-part4](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-12/Android进行单元测试难在哪-part4.md)  | [chaossss](https://github.com/chaossss)|
+| [当复仇者联盟遇上Dragger2、RxJava和Retrofit的巧妙结合](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-12/当复仇者联盟遇上Dragger2、RxJava和Retrofit的巧妙结合.md)  | [Rocko](https://github.com/Rocko)      |
+| [Ted Mosby - 软件架构](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-12/MVP框架Mosby架构详解.md)  | [Mr.Simple](https://github.com/bboyfeiyu)|
+| [Android自动截屏工具](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-12/Android自动截屏工具.md)  | [sundroid](https://github.com/sundroid)     |
+| [Android上MVP的介绍](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-12/Android上MVP的介绍.md)  | [MiJack](https://github.com/MiJack)     |
 
 
 
 # 2015.5.24 ( 第十一期 )
 | 文章名称 |   译者  | 
 |---------|--------|
-| [Android-Espresso测试框架介绍](issue-11/Android-Espresso测试框架介绍.md)  | [zhengxiaopeng](https://github.com/zhengxiaopeng)      |
-| [Android 进行单元测试难在哪-part3](issue-11/Android进行单元测试难在哪-part3.md)  | [chaossss](https://github.com/chaossss)|
-| [Code Review最佳实践](issue-11/Code Review最佳实践.md)  | [ayyb1988](https://github.com/ayyb1988)      |
-| [听FaceBook工程师讲Custom-ViewGroups](issue-11/听FaceBook工程师讲Custom-ViewGroups.md)  | [objectlife](https://github.com/objectlife)|
-| [详解Dagger2](issue-11/详解Dagger2.md)  | [xianjiajun](https://github.com/xianjiajun)     |
+| [Android-Espresso测试框架介绍](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-11/Android-Espresso测试框架介绍.md)  | [zhengxiaopeng](https://github.com/zhengxiaopeng)      |
+| [Android 进行单元测试难在哪-part3](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-11/Android进行单元测试难在哪-part3.md)  | [chaossss](https://github.com/chaossss)|
+| [Code Review最佳实践](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-11/Code Review最佳实践.md)  | [ayyb1988](https://github.com/ayyb1988)      |
+| [听FaceBook工程师讲Custom-ViewGroups](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-11/听FaceBook工程师讲Custom-ViewGroups.md)  | [objectlife](https://github.com/objectlife)|
+| [详解Dagger2](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-11/详解Dagger2.md)  | [xianjiajun](https://github.com/xianjiajun)     |
 
 
 
 # 2015.5.17 ( 第十期 )
 | 文章名称 |   译者  | 
 |---------|--------|
-| [Android如何直播RTMP流](issue-10/Android如何直播RTMP流.md)  | [ayyb1988](https://github.com/ayyb1988)      |
-| [Android 进行单元测试难在哪-part2](issue-10/Android进行单元测试难在哪-part2.md)  | [chaossss](https://github.com/chaossss)|
-| [Kotlin-for-Android-(IV)：自定义视图和Android的扩展](issue-10/Kotlin-for-Android-(IV)：自定义视图和Android的扩展.md)  | [sundroid](https://github.com/sundroid)      |
-| [使用Facebook-SDK为安卓应用添加Like按钮](issue-10/使用Facebook-SDK为安卓应用添加Like按钮.md)  | [objectlife](https://github.com/objectlife)|
-| [将基于Dagger-1开发的项目迁移到Dagger-2中](issue-10/将基于Dagger-1开发的项目迁移到Dagger-2中.md)  | [chaossss](https://github.com/chaossss)     |
+| [Android如何直播RTMP流](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-10/Android如何直播RTMP流.md)  | [ayyb1988](https://github.com/ayyb1988)      |
+| [Android 进行单元测试难在哪-part2](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-10/Android进行单元测试难在哪-part2.md)  | [chaossss](https://github.com/chaossss)|
+| [Kotlin-for-Android-(IV)：自定义视图和Android的扩展](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-10/Kotlin-for-Android-(IV)：自定义视图和Android的扩展.md)  | [sundroid](https://github.com/sundroid)      |
+| [使用Facebook-SDK为安卓应用添加Like按钮](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-10/使用Facebook-SDK为安卓应用添加Like按钮.md)  | [objectlife](https://github.com/objectlife)|
+| [将基于Dagger-1开发的项目迁移到Dagger-2中](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-10/将基于Dagger-1开发的项目迁移到Dagger-2中.md)  | [chaossss](https://github.com/chaossss)     |
 
 
 
 # 2015.5.10 ( 第九期 )
 | 文章名称 |   译者  | 
 |---------|--------|
-| [Android 10ms问题：关于Android音频路径延迟的解释](issue-9/Android 10ms问题：关于Android音频路径延迟的解释.md)  | [objectlife](https://github.com/objectlife)      |
-| [Android进行单元测试难在哪-part1](issue-9/Android进行单元测试难在哪-part1.md)  | [chaossss](https://github.com/chaossss)|
-| [NotRxJava懒人专用指南](issue-9/NotRxJava懒人专用指南.md)  | [Rocko](https://github.com/Rocko)      |
-| [使用Android Studio进行单元测试](issue-9/使用Android-Studio进行单元测试.md)  | [ZhaoKaiQiang](https://github.com/ZhaoKaiQiang)|
-| [通过Jenkins并行完成UI的自动化测试](issue-9/通过Jenkins并行完成UI的自动化测试.md)  | [chaossss](https://github.com/chaossss)     |
-| [创建-RecyclerView-LayoutManager-Part-1](issue-9/创建-RecyclerView-LayoutManager-Part-1.md)  | [tiiime](https://github.com/tiiime)     |
+| [Android 10ms问题：关于Android音频路径延迟的解释](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-9/Android 10ms问题：关于Android音频路径延迟的解释.md)  | [objectlife](https://github.com/objectlife)      |
+| [Android进行单元测试难在哪-part1](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-9/Android进行单元测试难在哪-part1.md)  | [chaossss](https://github.com/chaossss)|
+| [NotRxJava懒人专用指南](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-9/NotRxJava懒人专用指南.md)  | [Rocko](https://github.com/Rocko)      |
+| [使用Android Studio进行单元测试](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-9/使用Android-Studio进行单元测试.md)  | [ZhaoKaiQiang](https://github.com/ZhaoKaiQiang)|
+| [通过Jenkins并行完成UI的自动化测试](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-9/通过Jenkins并行完成UI的自动化测试.md)  | [chaossss](https://github.com/chaossss)     |
+| [创建-RecyclerView-LayoutManager-Part-1](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-9/创建-RecyclerView-LayoutManager-Part-1.md)  | [tiiime](https://github.com/tiiime)     |
 
 
 
@@ -158,26 +158,26 @@
 # 2015.5.3 ( 第八期 )
 | 文章名称 |   译者  | 
 |---------|--------|
-| [Android 进行单元测试难在哪-序](issue-8/Android 进行单元测试难在哪-序.md)  | [chaossss](https://github.com/chaossss)      |
-| [Custom-Drawables](issue-8/Custom-Drawables.md)  | [SwinZh](https://github.com/SwinZh)      |
-| [Support Libraries v22.1.0](issue-8/Support Libraries v22.1.0.md)  | [tiiime](https://github.com/tiiime)      |
-| [检测Android应用的启动与关闭](issue-8/检测Android应用的启动与关闭.md)  | [xianjiajun](https://github.com/xianjiajun)      |
-| [开始学习Material Design](issue-8/开始学习Material Design.md)  | [xu6148152](https://github.com/xu6148152)      |
-| [如何在Android上响应各种信息通知](issue-8/如何在Android上响应各种信息通知.md)  | [MrLoong](https://github.com/MrLoong)     |
+| [Android 进行单元测试难在哪-序](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-8/Android 进行单元测试难在哪-序.md)  | [chaossss](https://github.com/chaossss)      |
+| [Custom-Drawables](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-8/Custom-Drawables.md)  | [SwinZh](https://github.com/SwinZh)      |
+| [Support Libraries v22.1.0](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-8/Support Libraries v22.1.0.md)  | [tiiime](https://github.com/tiiime)      |
+| [检测Android应用的启动与关闭](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-8/检测Android应用的启动与关闭.md)  | [xianjiajun](https://github.com/xianjiajun)      |
+| [开始学习Material Design](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-8/开始学习Material Design.md)  | [xu6148152](https://github.com/xu6148152)      |
+| [如何在Android上响应各种信息通知](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-8/如何在Android上响应各种信息通知.md)  | [MrLoong](https://github.com/MrLoong)     |
 
 
 
 # 2015.4.26 ( 第七期 )
 | 文章名称 |   译者  | 
 |---------|--------|
-| [使用Robolectric和Android生成代码覆盖率报告](issue-7/使用Robolectric和Android生成代码覆盖率报告)  | [normalme](https://github.com/normalme)      | 
-| [Retrofit开发指南](issue-7/Retrofit开发指南)  | [yaoqinwei](https://github.com/yaoqinwei)      |   
-| [Android测试框架:Dagger2+Espresso2+Mockito](issue-7/Android测试框架：Dagger2+Espresso2+Mockito)  | [yaoqinwei](https://github.com/yaoqinwei)      |   
-| [在Activity中使用Thread导致的内存泄漏](issue-7/在Activity中使用Thread导致的内存泄漏)  | [chaossss](https://github.com/chaossss)      |  
-| [深入浅出Android 新特性-Transition-Part-3a](issue-7/深入浅出Android新特性-Transition-Part-3a)  | [tiiime](https://github.com/tiiime)      |   
-| [深入浅出Android 新特性-Transition-Part-3b](issue-7/深入浅出Android新特性-Transition-Part-3b)  | [tiiime](https://github.com/tiiime)      |  
-| [Android Lollipop 5.1.1 更新](issue-7/Android-Lollipop-update.md)  | [Mr.Simple](https://github.com/bboyfeiyu) 
-| [Android Support 库 22.1版](issue-7/Android-Support库22.1版.md)  | [Rocko](https://github.com/zhengxiaopeng) |     
+| [使用Robolectric和Android生成代码覆盖率报告](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-7/使用Robolectric和Android生成代码覆盖率报告)  | [normalme](https://github.com/normalme)      | 
+| [Retrofit开发指南](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-7/Retrofit开发指南)  | [yaoqinwei](https://github.com/yaoqinwei)      |   
+| [Android测试框架:Dagger2+Espresso2+Mockito](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-7/Android测试框架：Dagger2+Espresso2+Mockito)  | [yaoqinwei](https://github.com/yaoqinwei)      |   
+| [在Activity中使用Thread导致的内存泄漏](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-7/在Activity中使用Thread导致的内存泄漏)  | [chaossss](https://github.com/chaossss)      |  
+| [深入浅出Android 新特性-Transition-Part-3a](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-7/深入浅出Android新特性-Transition-Part-3a)  | [tiiime](https://github.com/tiiime)      |   
+| [深入浅出Android 新特性-Transition-Part-3b](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-7/深入浅出Android新特性-Transition-Part-3b)  | [tiiime](https://github.com/tiiime)      |  
+| [Android Lollipop 5.1.1 更新](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-7/Android-Lollipop-update.md)  | [Mr.Simple](https://github.com/bboyfeiyu) 
+| [Android Support 库 22.1版](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-7/Android-Support库22.1版.md)  | [Rocko](https://github.com/zhengxiaopeng) |     
 
 
 
