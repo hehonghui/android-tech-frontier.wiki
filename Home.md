@@ -186,13 +186,13 @@
 ## 2015.4.19 ( 第六期 )
 | 文章名称 |   译者  |  出处  |
 |---------|--------|-------|
-| [Android性能优化系列](android-blog/Android性能优化系列)  | [胡凯](https://hukai.me)      |   [google](android-blog/Android性能优化系列/readme.md)   |
-| [那些年我们错过的响应式编程](androidweekly/那些年我们错过的响应式编程)  | [yaoqinwei](https://github.com/yaoqinwei)       |   [AndroidWeekly issue #145](http://androidweekly.net/issues/issue-145)    |
-| [深入浅出Android 新特性-Transition-Part-2](others/深入浅出Android 新特性-Transition-Part-2)  | [tiiime](https://github.com/tiiime)       |   [androiddesignpatterns.com](http://www.androiddesignpatterns.com/2014/12/activity-fragment-content-transitions-in-depth-part2.html)    |
-| [Kotlin for Android (III)-扩展函数与默认值](androidweekly/Kotlin for Android (III)-扩展函数与默认值)  | [Lollypo](https://github.com/Lollypo)      |   [AndroidWeekly issue #148](http://androidweekly.net/issues/issue-148)   |
-| [功能测试框架 espresso](androidweekly/功能测试框架 espresso)  | [Lollypo](https://github.com/Lollypo)      |   [AndroidWeekly issue #147](http://androidweekly.net/issues/issue-147)   |
-| [如何在本地搭建一个Android应用crashing跟踪系统－ACRA](others/如何在本地搭建一个Android应用crashing跟踪系统－ACRA)  | [sundroid](https://github.com/sundroid)     |   [inthecheesefactory.com](http://inthecheesefactory.com/blog/how-to-install-and-use-acra-android/en)   |
-| [实现Instagram的Material Design概念设计](others/InstaMaterial概念设计系列/实现Instagram的Material Design概念设计)  | [jianghejie](https://github.com/jianghejie)      |   [frogermcs.github.io](http://frogermcs.github.io/Instagram-with-Material-Design-concept-is-getting-real/)   |
+| [Android性能优化系列](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/android-blog/Android性能优化系列)  | [胡凯](https://hukai.me)      |   [google](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/android-blog/Android性能优化系列/readme.md)   |
+| [那些年我们错过的响应式编程](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/那些年我们错过的响应式编程)  | [yaoqinwei](https://github.com/yaoqinwei)       |   [AndroidWeekly issue #145](http://androidweekly.net/issues/issue-145)    |
+| [深入浅出Android 新特性-Transition-Part-2](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/others/深入浅出Android 新特性-Transition-Part-2)  | [tiiime](https://github.com/tiiime)       |   [androiddesignpatterns.com](http://www.androiddesignpatterns.com/2014/12/activity-fragment-content-transitions-in-depth-part2.html)    |
+| [Kotlin for Android (III)-扩展函数与默认值](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/Kotlin for Android (III)-扩展函数与默认值)  | [Lollypo](https://github.com/Lollypo)      |   [AndroidWeekly issue #148](http://androidweekly.net/issues/issue-148)   |
+| [功能测试框架 espresso](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/功能测试框架 espresso)  | [Lollypo](https://github.com/Lollypo)      |   [AndroidWeekly issue #147](http://androidweekly.net/issues/issue-147)   |
+| [如何在本地搭建一个Android应用crashing跟踪系统－ACRA](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/others/如何在本地搭建一个Android应用crashing跟踪系统－ACRA)  | [sundroid](https://github.com/sundroid)     |   [inthecheesefactory.com](http://inthecheesefactory.com/blog/how-to-install-and-use-acra-android/en)   |
+| [实现Instagram的Material Design概念设计](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/others/InstaMaterial概念设计系列/实现Instagram的Material Design概念设计)  | [jianghejie](https://github.com/jianghejie)      |   [frogermcs.github.io](http://frogermcs.github.io/Instagram-with-Material-Design-concept-is-getting-real/)   |
 
 
 
@@ -200,38 +200,35 @@
 ## 2015.4.12 ( 第五期 )
 | 文章名称 |   译者  |  出处  |
 |---------|--------|-------|
-| [符合Material Design的抽屉导航效果](androidweekly/符合Material Design的抽屉导航效果)  | [wly2014](https://github.com/wly2014)       |   [AndroidWeekly issue #145](http://androidweekly.net/issues/issue-145)    |
-| [深入了解Android图形管道 第一部分](androidweekly/深入了解Android Graphics Pipeline-part-1)  |    [dupengwei](https://github.com/dupengwei)       |   [AndroidWeekly issue #147](https://blog.inovex.de/android-graphics-pipeline-from-button-to-framebuffer-part-1/)    |
-| [深入了解Android图形管道 第二部分](androidweekly/深入了解Android Graphics Pipeline-part-2)  |    [chaossss](https://github.com/chaossss)       |   [AndroidWeekly issue #147](http://androidweekly.net/issues/issue-147)    |
-| [Android性能案例研究续集](androidweekly/Android性能案例研究续集)  |    [shenyansycn](https://github.com/shenyansycn)       |   [AndroidWeekly issue #146](http://androidweekly.net/issues/issue-146)    |
-| [安卓的模糊视图](androidweekly/安卓的模糊视图)  |    [lvtea0105](https://github.com/lvtea0105)       |   [AndroidWeekly issue #145](http://androidweekly.net/issues/issue-145)    |
-| [Google推荐的图片加载库Glide介绍](others/Google推荐的图片加载库Glide介绍)  |    [jianghejie](https://github.com/jianghejie)       |   [inthecheesefactory.com](http://inthecheesefactory.com/blog/get-to-know-glide-recommended-by-google/en)    |
+| [符合Material Design的抽屉导航效果](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/符合Material Design的抽屉导航效果)  | [wly2014](https://github.com/wly2014)       |   [AndroidWeekly issue #145](http://androidweekly.net/issues/issue-145)    |
+| [深入了解Android图形管道 第一部分](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/深入了解Android Graphics Pipeline-part-1)  |    [dupengwei](https://github.com/dupengwei)       |   [AndroidWeekly issue #147](https://blog.inovex.de/android-graphics-pipeline-from-button-to-framebuffer-part-1/)    |
+| [深入了解Android图形管道 第二部分](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/深入了解Android Graphics Pipeline-part-2)  |    [chaossss](https://github.com/chaossss)       |   [AndroidWeekly issue #147](http://androidweekly.net/issues/issue-147)    |
+| [Android性能案例研究续集](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/Android性能案例研究续集)  |    [shenyansycn](https://github.com/shenyansycn)       |   [AndroidWeekly issue #146](http://androidweekly.net/issues/issue-146)    |
+| [安卓的模糊视图](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/安卓的模糊视图)  |    [lvtea0105](https://github.com/lvtea0105)       |   [AndroidWeekly issue #145](http://androidweekly.net/issues/issue-145)    |
+| [Google推荐的图片加载库Glide介绍](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/others/Google推荐的图片加载库Glide介绍)  |    [jianghejie](https://github.com/jianghejie)       |   [inthecheesefactory.com](http://inthecheesefactory.com/blog/get-to-know-glide-recommended-by-google/en)    |
 
 
 
 ## 2015.4.8 ( 第四期 )
 | 文章名称 |   译者  |  出处  |
 |---------|--------|-------|
-| [FaceBook推出的Android图片加载库-Fresco](others/FaceBook推出的Android图片加载库-Fresco)  | [ZhaoKaiQiang](https://github.com/https://github.com/ZhaoKaiQiang)       |   [code.facebook.com](https://code.facebook.com/posts/366199913563917/introducing-fresco-a-new-image-library-for-android/)    |
-| [Kotlin for Android (II)创建一个工程](androidweekly/Kotlin for Android (II)创建一个工程)  | [Lollypo](https://github.com/Lollypo)       |   [AndroidWeekly issue #147](http://androidweekly.net/issues/issue-147)|
-| [深入浅出Android 新特性-Transition-Part-1](others/深入浅出Android 新特性-Transition-Part-1)  | [tiiime](https://github.com/tiiime)       |   [androiddesignpatterns.com](http://www.androiddesignpatterns.com/2014/12/activity-fragment-transitions-in-android-lollipop-part1.html)|
-| [在Android调试模式中使用Stetho](androidweekly/在Android调试模式中使用Stetho)  | [BillionWang](https://github.com/BillionWang)       |   [littlerobots.nl](http://littlerobots.nl/blog/stetho-for-android-debug-builds-only/)|
-| [自动化截图－应用分发时的自动截图方案](others/自动化截图－应用分发时的自动截图方案)  | [chaossss](https://github.com/chaossss)       |   [flavienlaurent.com](http://flavienlaurent.com/blog/2014/12/05/screenshot_automation/)|
-
-
-
+| [FaceBook推出的Android图片加载库-Fresco](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/others/FaceBook推出的Android图片加载库-Fresco)  | [ZhaoKaiQiang](https://github.com/https://github.com/ZhaoKaiQiang)       |   [code.facebook.com](https://code.facebook.com/posts/366199913563917/introducing-fresco-a-new-image-library-for-android/)    |
+| [Kotlin for Android (II)创建一个工程](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/Kotlin for Android (II)创建一个工程)  | [Lollypo](https://github.com/Lollypo)       |   [AndroidWeekly issue #147](http://androidweekly.net/issues/issue-147)|
+| [深入浅出Android 新特性-Transition-Part-1](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/others/深入浅出Android 新特性-Transition-Part-1)  | [tiiime](https://github.com/tiiime)       |   [androiddesignpatterns.com](http://www.androiddesignpatterns.com/2014/12/activity-fragment-transitions-in-android-lollipop-part1.html)|
+| [在Android调试模式中使用Stetho](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/在Android调试模式中使用Stetho)  | [BillionWang](https://github.com/BillionWang)       |   [littlerobots.nl](http://littlerobots.nl/blog/stetho-for-android-debug-builds-only/)|
+| [自动化截图－应用分发时的自动截图方案](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/others/自动化截图－应用分发时的自动截图方案)  | [chaossss](https://github.com/chaossss)       |   [flavienlaurent.com](http://flavienlaurent.com/blog/2014/12/05/screenshot_automation/)|
 
 
 ## 2015.4.3 ( 第三期 )
 | 文章名称 |   译者  |  出处  |
 |---------|--------|-------|
-| [深入了解Bundle和Map](androidweekly/深入了解Bundle和Map)  | [yinna317](https://github.com/yinna317)       |   [AndroidWeekly issue #145](http://androidweekly.net/issues/issue-145)    |
-| [Square 开源库Flow和Mortar的介绍](androidweekly/Square 开源库Flow和Mortar的介绍)  | [sundroid](https://github.com/sundroid)( [chaossss](https://github.com/chaossss) 协同翻译) |  [AndroidWeekly issue #142](http://androidweekly.net/issues/issue-142)  |
-| [使用RxJava.Observable取代AsyncTask和AsyncTaskLoader](androidweekly/使用RxJava.Observable取代AsyncTask和AsyncTaskLoader)  | [ZhaoKaiQiang](https://github.com/ZhaoKaiQiang)       |   [AndroidWeekly issue #142](http://androidweekly.net/issues/issue-142)  |
-| [上传拍下的照片、视频到服务器](others/上传拍下的照片、视频到服务器)  | [chaossss](https://github.com/chaossss)       |   [http://www.androidhive.info/](http://www.androidhive.info/2014/12/android-uploading-camera-image-video-to-server-with-progress-bar/)    |
-| [简化Android的UI开发](others/简化Android的UI开发)  | [chaossss](https://github.com/chaossss)       |   [zserge.com](http://zserge.com/)    |
-| [安卓字体渲染器](androidweekly/安卓字体渲染器)  | [7heaven](http://github.com/7heaven)       |   [AndroidWeekly issue #102](http://androidweekly.net/issues/issue-102)    |
-| [在Android 5.0中使用JobScheduler](androidweekly/在Android%205.0中使用JobScheduler)  | [Mr.Simple](http://github.com/bboyfeiyu)       |   [AndroidWeekly issue #146](http://androidweekly.net/issues/issue-146)    |
+| [深入了解Bundle和Map](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/深入了解Bundle和Map)  | [yinna317](https://github.com/yinna317)       |   [AndroidWeekly issue #145](http://androidweekly.net/issues/issue-145)    |
+| [Square 开源库Flow和Mortar的介绍](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/Square 开源库Flow和Mortar的介绍)  | [sundroid](https://github.com/sundroid)( [chaossss](https://github.com/chaossss) 协同翻译) |  [AndroidWeekly issue #142](http://androidweekly.net/issues/issue-142)  |
+| [使用RxJava.Observable取代AsyncTask和AsyncTaskLoader](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/使用RxJava.Observable取代AsyncTask和AsyncTaskLoader)  | [ZhaoKaiQiang](https://github.com/ZhaoKaiQiang)       |   [AndroidWeekly issue #142](http://androidweekly.net/issues/issue-142)  |
+| [上传拍下的照片、视频到服务器](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/others/上传拍下的照片、视频到服务器)  | [chaossss](https://github.com/chaossss)       |   [http://www.androidhive.info/](http://www.androidhive.info/2014/12/android-uploading-camera-image-video-to-server-with-progress-bar/)    |
+| [简化Android的UI开发](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/others/简化Android的UI开发)  | [chaossss](https://github.com/chaossss)       |   [zserge.com](http://zserge.com/)    |
+| [安卓字体渲染器](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/安卓字体渲染器)  | [7heaven](http://github.com/7heaven)       |   [AndroidWeekly issue #102](http://androidweekly.net/issues/issue-102)    |
+| [在Android 5.0中使用JobScheduler](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/在Android%205.0中使用JobScheduler)  | [Mr.Simple](http://github.com/bboyfeiyu)       |   [AndroidWeekly issue #146](http://androidweekly.net/issues/issue-146)    |
 
 
 
@@ -239,13 +236,13 @@
 ### 2015.3.27 ( 第二期)
 | 文章名称 |   译者  |  出处  |
 |---------|--------|-------|
-| [Google+ 团队的 Android UI 测试](android-blog/Google+ 团队的 Android UI 测试)  | [allenlsy](http://allelsy.com)       |   [Android Dev Blog](http://googletesting.blogspot.sg/2013/08/how-google-team-tests-mobile-apps.html)    |
-| [使用Robolectric的参数化测试](androidweekly/使用Robolectric的参数化测试)  | [Lollypo](https://github.com/Lollypo)       |    [AndroidWeekly issue #145](http://androidweekly.net/issues/issue-145)    |
-| [kotlin-for-android简介](androidweekly/kotlin-for-android简介)  | [canglangwenyue](https://github.com/canglangwenyue)       |    [AndroidWeekly issue #144](http://androidweekly.net/issues/issue-144)    |
-|[ListView或者RecycleView滚动时隐藏Toolbar(1)](androidweekly/ListView或者RecycleView滚动时隐藏Toolbar-part-1)  | [chaossss](https://github.com/chaossss)       |    [AndroidWeekly issue #141](http://androidweekly.net/issues/issue-141) |  
-|[ListView或者RecycleView滚动时隐藏Toolbar(2)](androidweekly/ListView或者RecycleView滚动时隐藏Toolbar-part-2)  | [chaossss](https://github.com/chaossss)       |    [AndroidWeekly issue #142](http://androidweekly.net/issues/issue-142)    |
-|[让你的Android应用能使用多种主题-Part-2](androidweekly/让你的Android应用能使用多种主题-Part-2)  | [chaossss](https://github.com/chaossss)       |    [AndroidWeekly Issue#144](http://androidweekly.net/issues/issue-144)    |
-| [清晰的软件架构 ( Bob大叔 )](others/清晰的软件架构)  | [zimoguo](https://github.com/zimoguo)       | [The Clean Architecture](http://blog.8thlight.com/uncle-bob/2012/08/13/the-clean-architecture.html)    |
+| [Google+ 团队的 Android UI 测试](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/android-blog/Google+ 团队的 Android UI 测试)  | [allenlsy](http://allelsy.com)       |   [Android Dev Blog](http://googletesting.blogspot.sg/2013/08/how-google-team-tests-mobile-apps.html)    |
+| [使用Robolectric的参数化测试](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/使用Robolectric的参数化测试)  | [Lollypo](https://github.com/Lollypo)       |    [AndroidWeekly issue #145](http://androidweekly.net/issues/issue-145)    |
+| [kotlin-for-android简介](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/kotlin-for-android简介)  | [canglangwenyue](https://github.com/canglangwenyue)       |    [AndroidWeekly issue #144](http://androidweekly.net/issues/issue-144)    |
+|[ListView或者RecycleView滚动时隐藏Toolbar(1)](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/ListView或者RecycleView滚动时隐藏Toolbar-part-1)  | [chaossss](https://github.com/chaossss)       |    [AndroidWeekly issue #141](http://androidweekly.net/issues/issue-141) |  
+|[ListView或者RecycleView滚动时隐藏Toolbar(2)](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/ListView或者RecycleView滚动时隐藏Toolbar-part-2)  | [chaossss](https://github.com/chaossss)       |    [AndroidWeekly issue #142](http://androidweekly.net/issues/issue-142)    |
+|[让你的Android应用能使用多种主题-Part-2](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/让你的Android应用能使用多种主题-Part-2)  | [chaossss](https://github.com/chaossss)       |    [AndroidWeekly Issue#144](http://androidweekly.net/issues/issue-144)    |
+| [清晰的软件架构 ( Bob大叔 )](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/others/清晰的软件架构)  | [zimoguo](https://github.com/zimoguo)       | [The Clean Architecture](http://blog.8thlight.com/uncle-bob/2012/08/13/the-clean-architecture.html)    |
 
 
 
@@ -255,8 +252,8 @@
 ### 2015.3.22 ( 第一期)
 | 文章名称 |   译者  |  出处  |
 |---------|--------|-------|
-| [一种在android中实现MVP模式的新思路](androidweekly/一种在android中实现MVP模式的新思路)  | [FTExplore](https://github.com/FTExplore)       |   [AndroidWeekly issue #144](http://blog.cainwong.com/android-mvp-an-alternate-approach/)    |
-| [一种更清晰的Android架构](androidweekly/一种更清晰的Android架构)  | [Mr.Simple](https://github.com/bboyfeiyu)       |   [AndroidWeekly issue #118](http://androidweekly.net/issues/issue-118)    |
-| [一个支持多设备的Android参考应用](androidweekly/一个支持多设备的Android参考应用) | [Mr.Simple](https://github.com/bboyfeiyu) |   [AndroidWeekly issue #144](http://androidweekly.net/issues/issue-144)    |
-| [让你的Android应用能使用多种主题 (Part 1)](androidweekly/让你的Android应用能使用多种主题-Part-1) | [chaossss](https://github.com/chaossss) |   [AndroidWeekly issue #144](http://androidweekly.net/issues/issue-144)    |
-| [欢迎来到Android多进程时代](androidweekly/欢迎来到Android多进程时代)  | [Lollypo](https://github.com/Lollypo)       |   [AndroidWeekly issue #144](http://androidweekly.net/issues/issue-144)    |
+| [一种在android中实现MVP模式的新思路](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/一种在android中实现MVP模式的新思路)  | [FTExplore](https://github.com/FTExplore)       |   [AndroidWeekly issue #144](http://blog.cainwong.com/android-mvp-an-alternate-approach/)    |
+| [一种更清晰的Android架构](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/一种更清晰的Android架构)  | [Mr.Simple](https://github.com/bboyfeiyu)       |   [AndroidWeekly issue #118](http://androidweekly.net/issues/issue-118)    |
+| [一个支持多设备的Android参考应用](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/一个支持多设备的Android参考应用) | [Mr.Simple](https://github.com/bboyfeiyu) |   [AndroidWeekly issue #144](http://androidweekly.net/issues/issue-144)    |
+| [让你的Android应用能使用多种主题 (Part 1)](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/让你的Android应用能使用多种主题-Part-1) | [chaossss](https://github.com/chaossss) |   [AndroidWeekly issue #144](http://androidweekly.net/issues/issue-144)    |
+| [欢迎来到Android多进程时代](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/欢迎来到Android多进程时代)  | [Lollypo](https://github.com/Lollypo)       |   [AndroidWeekly issue #144](http://androidweekly.net/issues/issue-144)    |
