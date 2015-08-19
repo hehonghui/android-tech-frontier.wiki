@@ -94,7 +94,7 @@
 | [Android-M的App-Links实现详解](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-15/Android-M的App-Links实现详解.md)  | [jianghejie](https://github.com/jianghejie)      |
 | [facebook代码分析工具-infer](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-15/facebook代码分析工具-infer.md)  | [Mr.Simple](https://github.com/bboyfeiyu)      |
 | [你可能漏掉的知识点-onResumeFragments](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-15/你可能漏掉的知识点-onResumeFragments.md)  | [jianghejie](https://github.com/jianghejie)      |
-| [如何修复编译时的MultiDex崩溃.md](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-15/你可能漏掉的知识点-onResumeFragments.md)  | [zijianwang90](https://github.com/zijianwang90)      |
+| [如何修复编译时的MultiDex崩溃.md](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-15/如何修复编译时的MultiDex崩溃.md)  | [zijianwang90](https://github.com/zijianwang90)      |
 
 # 2015.6.12 ( 第十四期 )
 | 文章名称 |   译者  | 
