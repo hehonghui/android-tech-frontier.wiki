@@ -1,5 +1,26 @@
 <b id="articles" ></b>
 ## 已完成列表
+# 2015.9.1 ( 第二十五期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [Android主题动态切换开源库Prism基本原理1-核心功能](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-25/Android%E4%B8%BB%E9%A2%98%E5%8A%A8%E6%80%81%E5%88%87%E6%8D%A2%E5%BC%80%E6%BA%90%E5%BA%93Prism%E5%9F%BA%E6%9C%AC%E5%8E%9F%E7%90%861-%E6%A0%B8%E5%BF%83%E5%8A%9F%E8%83%BD.md)  | [Desmond1121](https://github.com/Desmond1121) 
+| [Android主题动态切换开源库Prism基本原理2-搭配ViewPager使用](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-25/Android%E4%B8%BB%E9%A2%98%E5%8A%A8%E6%80%81%E5%88%87%E6%8D%A2%E5%BC%80%E6%BA%90%E5%BA%93Prism%E5%9F%BA%E6%9C%AC%E5%8E%9F%E7%90%862-%E6%90%AD%E9%85%8DViewPager%E4%BD%BF%E7%94%A8.md)  | [Desmond1121](https://github.com/Desmond1121) 
+| [Android主题动态切换开源库Prism基本原理3-搭配Palette使用](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-25/Android%E4%B8%BB%E9%A2%98%E5%8A%A8%E6%80%81%E5%88%87%E6%8D%A2%E5%BC%80%E6%BA%90%E5%BA%93Prism%E5%9F%BA%E6%9C%AC%E5%8E%9F%E7%90%863-%E6%90%AD%E9%85%8DPalette%E4%BD%BF%E7%94%A8.md)  | [Desmond1121](https://github.com/Desmond1121) 
+| [一个由内存泄漏引发的血案-Square](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-25/%E4%B8%80%E4%B8%AA%E5%86%85%E5%AD%98%E6%B3%84%E6%BC%8F%E5%BC%95%E5%8F%91%E7%9A%84%E8%A1%80%E6%A1%88-Square.md)  | [chaosssss](https://github.com/chaossss)
+| [在Android Lollipop中使用Palette抽取Bitmap颜色](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-25/%E5%9C%A8Android%20Lollipop%E4%B8%AD%E4%BD%BF%E7%94%A8Palette%E6%8A%BD%E5%8F%96Bitmap%E9%A2%9C%E8%89%B2.md)  | [Desmond1121](https://github.com/Desmond1121)
+
+
+
+# 2015.8.24 ( 第二十四期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [Android-LayerDrawable和Drawable.Callback](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-24/Android%20LayerDrawable%20%E5%92%8C%20Drawable.Callback.md)  | [Desmond1121](https://github.com/Desmond1121) 
+| [Android双向数据绑定](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-24/Android%E5%8F%8C%E5%90%91%E6%95%B0%E6%8D%AE%E7%BB%91%E5%AE%9A.md)  | [tiiime](https://github.com/tiiime) 
+| [Android设计与开发工作流](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-24/Android%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E4%BD%9C%E6%B5%81.md)  | [dengshiwei](https://github.com/dengshiwei) 
+| [适用于Android的Flux架构](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-24/%E9%80%82%E7%94%A8%E4%BA%8EAndroid%E7%9A%84Flux%E6%9E%B6%E6%9E%84.md)  | [Mr.Simple](https://github.com/Mr.Simple) 
+
+
+
 # 2015.8.17 ( 第二十三期 )
 | 文章名称 |   译者  | 
 |---------|--------|
