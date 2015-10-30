@@ -1,6 +1,29 @@
 <b id="articles" ></b>
 ## 已完成列表
-# 2015.9.1 ( 第二十五期 )
+# 2015.9.28 ( 第二十七期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [为什么不仅继承Observale而且使用Observale.create()？](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-27/%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E4%BB%85%E7%BB%A7%E6%89%BFObservale%E8%80%8C%E4%B8%94%E4%BD%BF%E7%94%A8Observable.create.md)  | [dengshiwei](https://github.com/dengshiwei) 
+| [为你的应用加速 - 安卓优化指南](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-27/%E4%B8%BA%E4%BD%A0%E7%9A%84%E5%BA%94%E7%94%A8%E5%8A%A0%E9%80%9F%20-%20%E5%AE%89%E5%8D%93%E4%BC%98%E5%8C%96%E6%8C%87%E5%8D%97.md)  | [Desmond1121](https://github.com/Desmond1121) 
+| [使用Gradle将项目发布到Bitbucket上](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-27/%E4%BD%BF%E7%94%A8Gradle%E5%B0%86%E9%A1%B9%E7%9B%AE%E5%8F%91%E5%B8%83%E5%88%B0Bitbucket%E4%B8%8A.md)  | [mijack](https://github.com/mijack) 
+| [开发你自己的Android授权管理器](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-27/%E5%BC%80%E5%8F%91%E4%BD%A0%E8%87%AA%E5%B7%B1%E7%9A%84Android%E6%8E%88%E6%9D%83%E7%AE%A1%E7%90%86%E5%99%A8.md)  | [kevinhong](https://github.com/kevinhong)
+
+
+
+
+# 2015.9.14 ( 第二十六期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [30分钟搭建一个android的私有Maven仓库](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-26/30%E5%88%86%E9%92%9F%E6%90%AD%E5%BB%BA%E4%B8%80%E4%B8%AAandroid%E7%9A%84%E7%A7%81%E6%9C%89Maven%E4%BB%93%E5%BA%93.md)  | [Desmond1121](https://github.com/Desmond1121) 
+| [Android架构演化之路](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-26/Android%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96%E4%B9%8B%E8%B7%AF.md)  | [Desmond1121](https://github.com/Desmond1121) 
+| [Tinting drawables](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-26/Tinting%20drawables.md)  | [Desmond1121](https://github.com/Desmond1121) 
+| [使用Systrace分析UI性能](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-26/%E4%BD%BF%E7%94%A8Systrace%E5%88%86%E6%9E%90UI%E6%80%A7%E8%83%BD.md)  | [Desmond1121](https://github.com/Desmond1121)
+| [在Android M中权限被拒绝时该如何处理](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-26/%E5%9C%A8Android%20M%E4%B8%AD%E6%9D%83%E9%99%90%E8%A2%AB%E6%8B%92%E7%BB%9D%E6%97%B6%E8%AF%A5%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86.md)  | [Desmond1121](https://github.com/Desmond1121)
+
+
+
+
+# 2015.8.31 ( 第二十五期 )
 | 文章名称 |   译者  | 
 |---------|--------|
 | [Android主题动态切换开源库Prism基本原理1-核心功能](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-25/Android%E4%B8%BB%E9%A2%98%E5%8A%A8%E6%80%81%E5%88%87%E6%8D%A2%E5%BC%80%E6%BA%90%E5%BA%93Prism%E5%9F%BA%E6%9C%AC%E5%8E%9F%E7%90%861-%E6%A0%B8%E5%BF%83%E5%8A%9F%E8%83%BD.md)  | [Desmond1121](https://github.com/Desmond1121) 
