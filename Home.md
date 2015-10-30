@@ -1,5 +1,17 @@
 <b id="articles" ></b>
 ## 已完成列表
+# 2015.10.5 ( 第二十八期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [数据绑定(Data Binding)-Part1](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-28/%E6%95%B0%E6%8D%AE%E7%BB%91%E5%AE%9A(Data%20Binding)-Part1.md)  | [Desmond1121](https://github.com/Desmond1121) 
+| [数据绑定(Data Binding)-Part2](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-28/%E6%95%B0%E6%8D%AE%E7%BB%91%E5%AE%9A(Data%20Binding)-Part2.md)  | [Desmond1121](https://github.com/Desmond1121) 
+| [数据绑定(Data Binding)-Part3](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-28/%E6%95%B0%E6%8D%AE%E7%BB%91%E5%AE%9A(Data%20Binding)-Part3.md)  | [Desmond1121](https://github.com/Desmond1121) 
+| [数据绑定(Data Binding)-Part4](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-28/%E6%95%B0%E6%8D%AE%E7%BB%91%E5%AE%9A(Data%20Binding)-Part4.md)  | [Desmond1121](https://github.com/Desmond1121)
+| [数据绑定(Data Binding)-Part5](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-28/%E6%95%B0%E6%8D%AE%E7%BB%91%E5%AE%9A(Data%20Binding)-Part5.md)  | [Desmond1121](https://github.com/Desmond1121)
+
+
+
+
 # 2015.9.28 ( 第二十七期 )
 | 文章名称 |   译者  | 
 |---------|--------|
