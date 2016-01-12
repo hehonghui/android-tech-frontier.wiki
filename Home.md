@@ -28,9 +28,9 @@
 |---------|--------|
 | [30分钟搭建一个android的私有Maven仓库](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-26/30%E5%88%86%E9%92%9F%E6%90%AD%E5%BB%BA%E4%B8%80%E4%B8%AAandroid%E7%9A%84%E7%A7%81%E6%9C%89Maven%E4%BB%93%E5%BA%93.md)  | [Desmond1121](https://github.com/Desmond1121) 
 | [Android架构演化之路](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-26/Android%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96%E4%B9%8B%E8%B7%AF.md)  | [Desmond1121](https://github.com/Desmond1121) 
-| [Tinting drawables](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-26/Tinting%20drawables.md)  | [Desmond1121](https://github.com/Desmond1121) 
-| [使用Systrace分析UI性能](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-26/%E4%BD%BF%E7%94%A8Systrace%E5%88%86%E6%9E%90UI%E6%80%A7%E8%83%BD.md)  | [Desmond1121](https://github.com/Desmond1121)
-| [在Android M中权限被拒绝时该如何处理](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-26/%E5%9C%A8Android%20M%E4%B8%AD%E6%9D%83%E9%99%90%E8%A2%AB%E6%8B%92%E7%BB%9D%E6%97%B6%E8%AF%A5%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86.md)  | [Desmond1121](https://github.com/Desmond1121)
+| [Tinting drawables](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-27/Tinting%20drawables.md)  | [Desmond1121](https://github.com/Desmond1121) 
+| [使用Systrace分析UI性能](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-27/%E4%BD%BF%E7%94%A8Systrace%E5%88%86%E6%9E%90UI%E6%80%A7%E8%83%BD.md)  | [Desmond1121](https://github.com/Desmond1121)
+| [在Android M中权限被拒绝时该如何处理](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-27/%E5%9C%A8Android%20M%E4%B8%AD%E6%9D%83%E9%99%90%E8%A2%AB%E6%8B%92%E7%BB%9D%E6%97%B6%E8%AF%A5%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86.md)  | [Desmond1121](https://github.com/Desmond1121)
 
 
 
