@@ -1,5 +1,51 @@
 <b id="articles" ></b>
 ## 已完成列表
+# 2015.11.2 ( 第三十二期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [高性能ListViews](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-32/%E9%AB%98%E6%80%A7%E8%83%BDListViews.md)| [liuling07](https://github.com/liuling07) 
+| [重构Plaid-响应式的MVP模式](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-32/%E9%87%8D%E6%9E%84Plaid-%E5%93%8D%E5%BA%94%E5%BC%8F%E7%9A%84MVP%E6%A8%A1%E5%BC%8F.md)  | [hanks-zyh](https://github.com/hanks-zyh)
+| [实现Android6.0的直接分享（Direct Share ）功能](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-32/%E5%AE%9E%E7%8E%B0%E5%AE%89%E5%8D%936.0%E7%9A%84%E7%9B%B4%E6%8E%A5%E5%88%86%E4%BA%AB%EF%BC%88Direct%20Share%20%EF%BC%89%E5%8A%9F%E8%83%BD.md)| [Davidrou](https://github.com/Davidrou) 
+| [剪刀手:Android平台上的图片裁剪库](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-32/%E5%89%AA%E5%88%80%E6%89%8B%E2%80%94Android%E5%B9%B3%E5%8F%B0%E4%B8%8A%E7%9A%84%E5%9B%BE%E7%89%87%E8%A3%81%E5%89%AA%E5%BA%93.md)  | [Damonzh](https://github.com/Damonzh)
+| [AppBarLayout的越界滚动行为](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-32/AppBarLayout%E7%9A%84%E8%B6%8A%E7%95%8C%E6%BB%9A%E5%8A%A8%E8%A1%8C%E4%B8%BA.md)  | [liuling07](https://github.com/liuling07)
+
+
+
+
+# 2015.11.2 ( 第三十一期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [Android 中的依赖注入框架](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-31/Android%20%E4%B8%AD%E7%9A%84%E4%BE%9D%E8%B5%96%E6%B3%A8%E5%85%A5%E6%A1%86%E6%9E%B6.md)| [chaossss](https://github.com/chaossss) 
+| [Android中调试RxJava](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-31/Android%E4%B8%AD%E8%B0%83%E8%AF%95RxJava.md)  | [chaossss](https://github.com/chaossss)
+| [Android应用架构](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-31/Android%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84.md)| [小鄧子的简书](http://www.jianshu.com/users/df40282480b4/latest_articles) 
+| [Espresso保存和恢复状态](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-31/Espresso%E4%BF%9D%E5%AD%98%E5%92%8C%E6%81%A2%E5%A4%8D%E7%8A%B6%E6%80%81.md)  | [DroidWorkerLYF](https://github.com/DroidWorkerLYF)
+| [Android 开发生僻却实用的知识点 Part 3](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-31/Android%E5%BC%80%E5%8F%91%E7%94%9F%E5%83%BB%E5%8D%B4%E5%AE%9E%E7%94%A8%E7%9A%84%E7%9F%A5%E8%AF%86%E7%82%B9Part3.md)  | [chaossss](https://github.com/chaossss)
+
+
+
+
+
+# 2015.10.26 ( 第三十期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [通过硬件层提高Android动画的性能](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-30/%E9%80%9A%E8%BF%87%E7%A1%AC%E4%BB%B6%E5%B1%82%E6%8F%90%E9%AB%98Android%E5%8A%A8%E7%94%BB%E7%9A%84%E6%80%A7%E8%83%BD.md)| [chaossss](https://github.com/chaossss) 
+| [Flux and Android](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-30/Flux%20and%20Android.md)  | [chaossss](https://github.com/chaossss)
+| [Android 开发生僻却实用的知识点 Part 1](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-30/Android%E5%BC%80%E5%8F%91%E7%94%9F%E5%83%BB%E5%8D%B4%E5%AE%9E%E7%94%A8%E7%9A%84%E7%9F%A5%E8%AF%86%E7%82%B9Part1.md)| [chaossss](https://github.com/chaossss) 
+| [Android 开发生僻却实用的知识点 Part 2](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-30/Android%E5%BC%80%E5%8F%91%E7%94%9F%E5%83%BB%E5%8D%B4%E5%AE%9E%E7%94%A8%E7%9A%84%E7%9F%A5%E8%AF%86%E7%82%B9Part1.md)  | [chaossss](https://github.com/chaossss)
+
+
+
+
+# 2015.10.19 ( 第二十九期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [注意API21(Android5.0)上的EditText](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-29/%E6%B3%A8%E6%84%8FAPI21(Android5.0)%E4%B8%8A%E7%9A%84EditText.md)  | [嗣音君](https://github.com/xiaolangpapa) 
+| [开发安全的Android应用](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-29/%E5%BC%80%E5%8F%91%E5%AE%89%E5%85%A8%E7%9A%84Android%E5%BA%94%E7%94%A8.md)  | [kevinhong](https://github.com/kevinhong) 
+| [Chrome自定义Tabs-让App和Web之间的转场更平顺](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-29/Chrome%E8%87%AA%E5%AE%9A%E4%B9%89Tabs-%E8%AE%A9App%E5%92%8CWeb%E4%B9%8B%E9%97%B4%E7%9A%84%E8%BD%AC%E5%9C%BA%E6%9B%B4%E5%B9%B3%E9%A1%BA.md)  | [嗣音君](https://github.com/xiaolangpapa) 
+
+
+
+
 # 2015.10.5 ( 第二十八期 )
 | 文章名称 |   译者  | 
 |---------|--------|
