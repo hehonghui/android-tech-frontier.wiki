@@ -1,5 +1,77 @@
 <b id="articles" ></b>
 ## 已完成列表
+# 2016.1.4 ( 第三十八期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [从网页中触发Android原生的分享Intent](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-38/%E4%BB%8E%E7%BD%91%E9%A1%B5%E4%B8%AD%E8%A7%A6%E5%8F%91Android%E5%8E%9F%E7%94%9F%E7%9A%84%E5%88%86%E4%BA%ABIntent.md)| [MrSimple](https://github.com/bboyfeiyu) 
+| [RecyclerView动画 第二部－幕后](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-38/RecyclerView%E5%8A%A8%E7%94%BB%20%E7%AC%AC%E4%BA%8C%E9%83%A8%EF%BC%8D%E5%B9%95%E5%90%8E.md| [shenyansycn](https://github.com/shenyansycn) 
+| [RecyclerView动画 第一部－动画效果是如何工作的](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-38/RecyclerView%E5%8A%A8%E7%94%BB%20%E7%AC%AC%E4%B8%80%E9%83%A8%EF%BC%8D%E5%8A%A8%E7%94%BB%E6%95%88%E6%9E%9C%E6%98%AF%E5%A6%82%E4%BD%95%E5%B7%A5%E4%BD%9C%E7%9A%84.md)| [shenyansycn](https://github.com/shenyansycn) 
+| [Android高性能JSON数据解析](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-38/Android%E9%AB%98%E6%80%A7%E8%83%BDJSON%E6%95%B0%E6%8D%AE%E8%A7%A3%E6%9E%90.md)| [mr_dsw](https://github.com/mr_dsw) 
+| [Android逆向工程-第三部分](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-38/Android%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B.md)| [mr_dsw](https://github.com/mr_dsw)
+
+
+
+
+# 2015.12.21 ( 第三十七期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [更加强大的Dagger2](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-37/%E6%9B%B4%E5%8A%A0%E5%BC%BA%E5%A4%A7%E7%9A%84Dagger2.md)| [lowwor](https://github.com/lowwor) 
+| [如何理解RxJava中的Subjects(第一部分)](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-37/%E5%A6%82%E4%BD%95%E7%90%86%E8%A7%A3RxJava%E4%B8%AD%E7%9A%84Subjects(%E7%AC%AC%E4%B8%80%E9%83%A8%E5%88%86).md)| [rednels](https://github.com/rednels) 
+| [在Android中使用并发来提高速度和性能](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-37/%E5%9C%A8Android%E4%B8%AD%E4%BD%BF%E7%94%A8%E5%B9%B6%E5%8F%91%E6%9D%A5%E6%8F%90%E9%AB%98%E9%80%9F%E5%BA%A6%E5%92%8C%E6%80%A7%E8%83%BD.md)| [yuweiguocn](https://github.com/yuweiguocn) 
+| [使用RxJava缓存Rest请求](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-37/%E4%BD%BF%E7%94%A8RxJava%E7%BC%93%E5%AD%98Rest%E8%AF%B7%E6%B1%82.md)| [rednels](https://github.com/rednels) 
+| [使用ACTION_PROCESS_TEXT创建自定义文本选择动作](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-37/%E4%BD%BF%E7%94%A8ACTION_PROCESS_TEXT%E5%88%9B%E5%BB%BA%E8%87%AA%E5%AE%9A%E4%B9%89%E6%96%87%E6%9C%AC%E9%80%89%E6%8B%A9%E5%8A%A8%E4%BD%9C.md)| [yuweiguocn](https://github.com/yuweiguocn)
+
+
+
+
+# 2015.12.7 ( 第三十六期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [Gradle小知识1](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-36/Gradle%E5%B0%8F%E7%9F%A5%E8%AF%861.md)| [Damonzh](https://github.com/Damonzh) 
+| [Gradle小知识2](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-36/Gradle%E5%B0%8F%E7%9F%A5%E8%AF%862.md)| [Damonzh](https://github.com/Damonzh) 
+| [Gradle小知识3](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-36/Gradle%E5%B0%8F%E7%9F%A5%E8%AF%863.md)| [Damonzh](https://github.com/Damonzh) 
+| [Gradle小知识4](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-36/Gradle%E5%B0%8F%E7%9F%A5%E8%AF%864.md)| [Damonzh](https://github.com/Damonzh) 
+| [Gradle提示和使用技巧](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-36/Gradle%E6%8F%90%E7%A4%BA%E5%92%8C%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7.md)| [yuweiguocn](https://github.com/yuweiguocn) 
+
+
+
+
+# 2015.11.30 ( 第三十五期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [近乎通用的VectorDrawable](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-35/%E8%BF%91%E4%B9%8E%E9%80%9A%E7%94%A8%E7%9A%84VectorDrawable.md)| [DroidWorkerLYF](https://github.com/DroidWorkerLYF) 
+| [让EditText中的链接即可点击又可编辑](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-35/%E8%AE%A9EditText%E4%B8%AD%E7%9A%84%E9%93%BE%E6%8E%A5%E5%8D%B3%E5%8F%AF%E7%82%B9%E5%87%BB%E5%8F%88%E5%8F%AF%E7%BC%96%E8%BE%91.md)  | [DroidWorkerLYF](https://github.com/DroidWorkerLYF)
+| [星球大战：原力觉醒或者用原力粉碎Android的视图](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-35/%E6%98%9F%E7%90%83%E5%A4%A7%E6%88%98%EF%BC%9A%E5%8E%9F%E5%8A%9B%E8%A7%89%E9%86%92%E6%88%96%E8%80%85%E7%94%A8%E5%8E%9F%E5%8A%9B%E7%B2%89%E7%A2%8EAndroid%E7%9A%84%E8%A7%86%E5%9B%BE.md)| [DroidWorkerLYF](https://github.com/DroidWorkerLYF) 
+| [我们为什么要用fitsSystemWindows?](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-35/%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E4%BB%AC%E8%A6%81%E7%94%A8fitsSystemWindows.md)| [LionelCursor](https://github.com/LionelCursor) 
+| [用Transition完成Fragment共享元素的切换](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-35/%E7%94%A8Transition%E5%AE%8C%E6%88%90Fragment%E5%85%B1%E4%BA%AB%E5%85%83%E7%B4%A0%E7%9A%84%E5%88%87%E6%8D%A2.md)  | [chaossss](https://github.com/chaossss)
+
+
+
+
+# 2015.11.16 ( 第三十四期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [在Android开发中使用RxJava](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-34/%E5%9C%A8Android%E5%BC%80%E5%8F%91%E4%B8%AD%E4%BD%BF%E7%94%A8RxJava.md)| [desmond1121](https://github.com/desmond1121) 
+| [Context是怎么泄露的:Handlers & Inner Classes](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-34/Context%E6%98%AF%E6%80%8E%E4%B9%88%E6%B3%84%E9%9C%B2%E7%9A%84Handlers%20%26%20Inner%20Classes.md)  | [Damonzh](https://github.com/Damonzh)
+| [Android逆向工程101 – Part 1](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-34/Android%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B101%20%E2%80%93%20Part%201.md)| [MiJack](https://github.com/MiJack) 
+| [Android逆向工程101 – Part 2](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-34/Android%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B101%20%E2%80%93%20Part%202.md)| [MiJack](https://github.com/MiJack) 
+
+
+
+
+
+# 2015.11.9 ( 第三十三期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [高效地配置okhttp](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-33/%E9%AB%98%E6%95%88%E5%9C%B0%E9%85%8D%E7%BD%AEokhttp.md)| [Damonzh](https://github.com/Damonzh) 
+| [如何自定义Lint规则](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-33/%E5%A6%82%E4%BD%95%E8%87%AA%E5%AE%9A%E4%B9%89Lint%E8%A7%84%E5%88%99.md)  | [desmond1121](https://github.com/desmond1121)
+| [使用ADB Shell的效率和乐趣-Part1](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-33/%E4%BD%BF%E7%94%A8ADB-Shell%E7%9A%84%E6%95%88%E7%8E%87%E5%92%8C%E4%B9%90%E8%B6%A3-part1.md)| [DroidWorkerLYF](https://github.com/DroidWorkerLYF) 
+| [下雪动画](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-33/%E4%B8%8B%E9%9B%AA%E5%8A%A8%E7%94%BB.md)  | [hanks-zyh](https://github.com/hanks-zyh)
+| [Android Libraries的依赖管理](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-33/Android%20Libraries%E7%9A%84%E4%BE%9D%E8%B5%96%E7%AE%A1%E7%90%86.md)  | [嗣音君](https://github.com/https://github.com/xiaolangpapa)
+
+
+
+
 # 2015.11.2 ( 第三十二期 )
 | 文章名称 |   译者  | 
 |---------|--------|
