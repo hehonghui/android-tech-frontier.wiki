@@ -1,10 +1,60 @@
 <b id="articles" ></b>
 ## 已完成列表
+# 2016.2.22 ( 第四十三期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [IndeterminateProgressbar解析 – Part 2](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-42/IndeterminateProgressbar%E8%A7%A3%E6%9E%90-Part%202.md)| [chaossss](https://github.com/chaossss) 
+| [LayoutInflater.inflate() 方法剖析](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-43/LayoutInflater.inflate()%20%E6%96%B9%E6%B3%95%E5%89%96%E6%9E%90.md)| [chaossss](https://github.com/chaossss) 
+| [结合motion和Transition实现共享元素的酷炫动画](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-43/%E7%BB%93%E5%90%88motion%E5%92%8CTransition%E5%AE%9E%E7%8E%B0%E5%85%B1%E4%BA%AB%E5%85%83%E7%B4%A0%E7%9A%84%E9%85%B7%E7%82%AB%E5%8A%A8%E7%94%BB.md)| [chaossss](https://github.com/chaossss) 
+| [通过CoordinatorLayout的Behavior拦截一切](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-43/%E9%80%9A%E8%BF%87CoordinatorLayout%E7%9A%84Behavior%E6%8B%A6%E6%88%AA%E4%B8%80%E5%88%87.md)| [chaossss](https://github.com/chaossss) 
+| [避免Android应用冷启动问题](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-43/%E9%81%BF%E5%85%8DAndroid%E5%BA%94%E7%94%A8%E5%86%B7%E5%90%AF%E5%8A%A8%E9%97%AE%E9%A2%98.md)| [chaossss](https://github.com/chaossss) 
+
+
+# 2016.2.8 ( 第四十二期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [IndeterminateProgressbar解析 – Part 1](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-42/IndeterminateProgressbar%E8%A7%A3%E6%9E%90-Part%201.md)| [chaossss](https://github.com/chaossss) 
+| [剖析OkHttp缓存机制](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-42/%E5%89%96%E6%9E%90okhttp%E7%BC%93%E5%AD%98%E6%9C%BA%E5%88%B6.md)| [chaossss](https://github.com/chaossss) 
+| [在Activity配置改变时保存状态](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-42/%E5%9C%A8Activity%E9%85%8D%E7%BD%AE%E6%94%B9%E5%8F%98%E6%97%B6%E4%BF%9D%E5%AD%98%E7%8A%B6%E6%80%81.md)| [chaossss](https://github.com/chaossss) 
+| [提高NYTimes的启动速度](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-42/%E6%8F%90%E9%AB%98NYTimes%E7%9A%84%E5%90%AF%E5%8A%A8%E9%80%9F%E5%BA%A6.md)| [chaossss](https://github.com/chaossss) 
+
+
+
+
+# 2016.2.1 ( 第四十一期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [Service十件你不知道的事](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-41/Service%E5%8D%81%E4%BB%B6%E4%BD%A0%E4%B8%8D%E7%9F%A5%E9%81%93%E7%9A%84%E4%BA%8B.md)| [chaossss](https://github.com/chaossss) 
+| [自定义 CoordinatorLayout 的行为](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-41/%E8%87%AA%E5%AE%9A%E4%B9%89CoordinatorLayout%E7%9A%84%E8%A1%8C%E4%B8%BA.md)| [chaossss](https://github.com/chaossss) 
+| [让你了解数据加载的生命周期](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-41/%E8%AE%A9%E4%BD%A0%E4%BA%86%E8%A7%A3%E6%95%B0%E6%8D%AE%E5%8A%A0%E8%BD%BD%E7%9A%84%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F.md)| [chaossss](https://github.com/chaossss) 
+
+
+
+# 2016.1.25 ( 第四十期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [权限 － 第一篇](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-40/%E6%9D%83%E9%99%90%20-%20%E7%AC%AC%E4%B8%80%E7%AF%87.md)| [shenyansycn](https://github.com/shenyansycn) 
+| [权限 － 第二篇](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-40/%E6%9D%83%E9%99%90%20-%20%E7%AC%AC%E4%BA%8C%E7%AF%87.md)| [shenyansycn](https://github.com/shenyansycn) 
+| [权限 － 第三篇](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-40/%E6%9D%83%E9%99%90%20-%20%E7%AC%AC%E4%B8%89%E7%AF%87.md)| [shenyansycn](https://github.com/shenyansycn) 
+| [权限 － 第四篇](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-40/%E6%9D%83%E9%99%90%20-%20%E7%AC%AC%E5%9B%9B%E7%AF%87.md)| [shenyansycn](https://github.com/shenyansycn) 
+
+
+
+# 2016.1.18 ( 第三十九期 )
+| 文章名称 |   译者  | 
+|---------|--------|
+| [Android Studio提示和技巧](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-39/Android%20Studio%E6%8F%90%E7%A4%BA%E5%92%8C%E6%8A%80%E5%B7%A7.md)| [chaossss](https://github.com/chaossss) 
+| [Android Multidex导致的App启动缓慢](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-39/Android%20dex%E5%88%86%E5%8C%85%E5%AF%BC%E8%87%B4%E7%9A%84App%E5%90%AF%E5%8A%A8%E9%80%9F%E5%BA%A6%E4%B8%8B%E9%99%8D.md)| [desmond1121](https://github.com/desmond1121) 
+| [RxJava中repeatWhen 和 retryWhen 操作符的解释](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-39/RxJava%E4%B8%ADrepeatWhen%20%E5%92%8C%20retryWhen%20%E6%93%8D%E4%BD%9C%E7%AC%A6%E7%9A%84%E8%A7%A3%E9%87%8A.md)| [lowwor](https://github.com/lowwor) 
+| [在滚动列表中播放视频](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-39/%E5%9C%A8%E6%BB%9A%E5%8A%A8%E5%88%97%E8%A1%A8%E4%B8%AD%E6%92%AD%E6%94%BE%E8%A7%86%E9%A2%91.md)| [chaossss](https://github.com/chaossss) 
+| [FragmentTransaction 与 Activity 状态丢失？](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-39/FragmentTransaction%20%E4%B8%8E%20Activity%20%E7%8A%B6%E6%80%81%E4%B8%A2%E5%A4%B1%EF%BC%9F.md)| [chaossss](https://github.com/chaossss) 
+
+
 # 2016.1.4 ( 第三十八期 )
 | 文章名称 |   译者  | 
 |---------|--------|
 | [从网页中触发Android原生的分享Intent](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-38/%E4%BB%8E%E7%BD%91%E9%A1%B5%E4%B8%AD%E8%A7%A6%E5%8F%91Android%E5%8E%9F%E7%94%9F%E7%9A%84%E5%88%86%E4%BA%ABIntent.md)| [MrSimple](https://github.com/bboyfeiyu) 
-| [RecyclerView动画 第二部－幕后](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-38/RecyclerView%E5%8A%A8%E7%94%BB%20%E7%AC%AC%E4%BA%8C%E9%83%A8%EF%BC%8D%E5%B9%95%E5%90%8E.md| [shenyansycn](https://github.com/shenyansycn) 
+| [RecyclerView动画 第二部－幕后](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-38/RecyclerView%E5%8A%A8%E7%94%BB%20%E7%AC%AC%E4%BA%8C%E9%83%A8%EF%BC%8D%E5%B9%95%E5%90%8E.md)| [shenyansycn](https://github.com/shenyansycn) 
 | [RecyclerView动画 第一部－动画效果是如何工作的](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-38/RecyclerView%E5%8A%A8%E7%94%BB%20%E7%AC%AC%E4%B8%80%E9%83%A8%EF%BC%8D%E5%8A%A8%E7%94%BB%E6%95%88%E6%9E%9C%E6%98%AF%E5%A6%82%E4%BD%95%E5%B7%A5%E4%BD%9C%E7%9A%84.md)| [shenyansycn](https://github.com/shenyansycn) 
 | [Android高性能JSON数据解析](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-38/Android%E9%AB%98%E6%80%A7%E8%83%BDJSON%E6%95%B0%E6%8D%AE%E8%A7%A3%E6%9E%90.md)| [mr_dsw](https://github.com/mr_dsw) 
 | [Android逆向工程-第三部分](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-38/Android%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B.md)| [mr_dsw](https://github.com/mr_dsw)
