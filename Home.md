@@ -3,7 +3,7 @@
 # 2016.2.22 ( 第四十三期 )
 | 文章名称 |   译者  | 
 |---------|--------|
-| [IndeterminateProgressbar解析 – Part 2](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-42/IndeterminateProgressbar%E8%A7%A3%E6%9E%90-Part%202.md)| [chaossss](https://github.com/chaossss) 
+| [IndeterminateProgressbar解析 – Part 2](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-43/IndeterminateProgressbar%E8%A7%A3%E6%9E%90-Part%202.md)| [chaossss](https://github.com/chaossss) 
 | [LayoutInflater.inflate() 方法剖析](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-43/LayoutInflater.inflate()%20%E6%96%B9%E6%B3%95%E5%89%96%E6%9E%90.md)| [chaossss](https://github.com/chaossss) 
 | [结合motion和Transition实现共享元素的酷炫动画](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-43/%E7%BB%93%E5%90%88motion%E5%92%8CTransition%E5%AE%9E%E7%8E%B0%E5%85%B1%E4%BA%AB%E5%85%83%E7%B4%A0%E7%9A%84%E9%85%B7%E7%82%AB%E5%8A%A8%E7%94%BB.md)| [chaossss](https://github.com/chaossss) 
 | [通过CoordinatorLayout的Behavior拦截一切](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-43/%E9%80%9A%E8%BF%87CoordinatorLayout%E7%9A%84Behavior%E6%8B%A6%E6%88%AA%E4%B8%80%E5%88%87.md)| [chaossss](https://github.com/chaossss) 
