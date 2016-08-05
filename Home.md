@@ -188,7 +188,7 @@
 
 
 
-# 2015.9.14 ( 第二十六期 )
+## 2015.9.14 ( 第二十六期 )
 | 文章名称 |   译者  | 
 |---------|--------|
 | [30分钟搭建一个android的私有Maven仓库](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-26/30%E5%88%86%E9%92%9F%E6%90%AD%E5%BB%BA%E4%B8%80%E4%B8%AAandroid%E7%9A%84%E7%A7%81%E6%9C%89Maven%E4%BB%93%E5%BA%93.md)  | [Desmond1121](https://github.com/Desmond1121) 
@@ -200,7 +200,7 @@
 
 
 
-# 2015.8.31 ( 第二十五期 )
+## 2015.8.31 ( 第二十五期 )
 | 文章名称 |   译者  | 
 |---------|--------|
 | [Android主题动态切换开源库Prism基本原理1-核心功能](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-25/Android%E4%B8%BB%E9%A2%98%E5%8A%A8%E6%80%81%E5%88%87%E6%8D%A2%E5%BC%80%E6%BA%90%E5%BA%93Prism%E5%9F%BA%E6%9C%AC%E5%8E%9F%E7%90%861-%E6%A0%B8%E5%BF%83%E5%8A%9F%E8%83%BD.md)  | [Desmond1121](https://github.com/Desmond1121) 
@@ -221,7 +221,7 @@
 
 
 
-# 2015.8.17 ( 第二十三期 )
+## 2015.8.17 ( 第二十三期 )
 | 文章名称 |   译者  | 
 |---------|--------|
 | [Android-MVVM模式](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-23/Android-MVVM模式.md)  | [shenyansycn](https://github.com/shenyansycn) 
@@ -231,7 +231,7 @@
 
 
 
-# 2015.8.10 ( 第二十二期 )
+## 2015.8.10 ( 第二十二期 )
 | 文章名称 |   译者  | 
 |---------|--------|
 | [Android-Activity测试](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-22/Android-Activity测试.md)  | [desmond1121](https://github.com/desmond1121) 
@@ -241,7 +241,7 @@
 
 
 
-# 2015.8.3 ( 第二十一期 )
+## 2015.8.3 ( 第二十一期 )
 | 文章名称 |   译者  | 
 |---------|--------|
 | [Android数据绑定-再见Presenter,你好ViewModel](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-21/Android数据绑定-再见Presenter,你好ViewModel.md)  | [ASCE1885](https://github.com/ASCE1885) 
@@ -258,7 +258,7 @@
 | [检测和解决Android应用的性能问题](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-20/检测和解决Android应用的性能问题.md)  | [Mr.Simple](https://github.com/bboyfeiyu) 
 
 
-# 2015.7.20 ( 第十九期 )
+## 2015.7.20 ( 第十九期 )
 | 文章名称 |   译者  | 
 |---------|--------|
 | [RxJava-Observables单元测试](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-19/RxJava-Observables单元测试.md)  | [dengshiwei](https://github.com/dengshiwei) 
@@ -268,7 +268,7 @@
 
 
 
-# 2015.7.13 ( 第十八期 )
+## 2015.7.13 ( 第十八期 )
 | 文章名称 |   译者  | 
 |---------|--------|
 | [用组合代替继承能为Activity带来什么](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-18/用组合代替继承能为Activity带来什么.md)  | [chaossss](https://github.com/chaossss) 
