@@ -1,6 +1,4 @@
-<b id="articles" ></b>
-## 已完成列表
-# 2016.2.22 ( 第四十三期 )
+## 2016.2.22 ( 第四十三期 )
 | 文章名称 |   译者  | 
 |---------|--------|
 | [IndeterminateProgressbar解析 – Part 2](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-43/IndeterminateProgressbar%E8%A7%A3%E6%9E%90-Part%202.md)| [chaossss](https://github.com/chaossss) 
@@ -10,7 +8,7 @@
 | [避免Android应用冷启动问题](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-43/%E9%81%BF%E5%85%8DAndroid%E5%BA%94%E7%94%A8%E5%86%B7%E5%90%AF%E5%8A%A8%E9%97%AE%E9%A2%98.md)| [chaossss](https://github.com/chaossss) 
 
 
-# 2016.2.8 ( 第四十二期 )
+## 2016.2.8 ( 第四十二期 )
 | 文章名称 |   译者  | 
 |---------|--------|
 | [IndeterminateProgressbar解析 – Part 1](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-42/IndeterminateProgressbar%E8%A7%A3%E6%9E%90-Part%201.md)| [chaossss](https://github.com/chaossss) 
@@ -21,7 +19,7 @@
 
 
 
-# 2016.2.1 ( 第四十一期 )
+## 2016.2.1 ( 第四十一期 )
 | 文章名称 |   译者  | 
 |---------|--------|
 | [Service十件你不知道的事](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-41/Service%E5%8D%81%E4%BB%B6%E4%BD%A0%E4%B8%8D%E7%9F%A5%E9%81%93%E7%9A%84%E4%BA%8B.md)| [chaossss](https://github.com/chaossss) 
@@ -70,7 +68,6 @@
 | [在Android中使用并发来提高速度和性能](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-37/%E5%9C%A8Android%E4%B8%AD%E4%BD%BF%E7%94%A8%E5%B9%B6%E5%8F%91%E6%9D%A5%E6%8F%90%E9%AB%98%E9%80%9F%E5%BA%A6%E5%92%8C%E6%80%A7%E8%83%BD.md)| [yuweiguocn](https://github.com/yuweiguocn) 
 | [使用RxJava缓存Rest请求](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-37/%E4%BD%BF%E7%94%A8RxJava%E7%BC%93%E5%AD%98Rest%E8%AF%B7%E6%B1%82.md)| [rednels](https://github.com/rednels) 
 | [使用ACTION_PROCESS_TEXT创建自定义文本选择动作](https://github.com/bboyfeiyu/android-tech-frontier/blob/master/issue-37/%E4%BD%BF%E7%94%A8ACTION_PROCESS_TEXT%E5%88%9B%E5%BB%BA%E8%87%AA%E5%AE%9A%E4%B9%89%E6%96%87%E6%9C%AC%E9%80%89%E6%8B%A9%E5%8A%A8%E4%BD%9C.md)| [yuweiguocn](https://github.com/yuweiguocn)
-
 
 
 
